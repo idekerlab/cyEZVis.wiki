@@ -57,4 +57,4 @@ To change these, you can use standard property dialog in Cytoscape:
 * Visualize it
 * ___App-->CalVR-->Send Current Network View___
 * Double-right-click on CalVR window to show menu
-* ___View All__ to fit the network view.
+* ___View All___ to fit the network view to the display
