@@ -18,6 +18,12 @@ It is a bit tricky to install CalVR on Mac because of lots of dependency.  Here 
 * [CalVR and EZVis on Mac](https://docs.google.com/document/d/19NtsdJbH4NBVx075d_B7bA1DW5ELkWNMf07AXehrmzI/edit?usp=sharing)
 
 ## Build
+Building is simple.  You just need to build the App with Maven.
+For now, you need to specify the IP address of the target CalVR system __before__ building this App.  ___PacketSender.java___ is the code you need to set IP address and port number.  Defaults are:
+
+* Port Number: 16667
+* IP address: 127.0.0.1
+ 
 ```
 mvn clean install
 cp target/mugic-0.1.1.jar ~/CytoscapeConfiguration/3/apps/installed
