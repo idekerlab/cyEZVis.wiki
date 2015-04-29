@@ -23,13 +23,27 @@ It is a bit tricky to install CalVR on Mac because of lots of dependency.  Here 
 * Install [Cytoscape](http://www.cytoscape.org/download.php).  Note that to develop this application, you DO NOT have to build Cytoscape itself.  Simply download and run installer.
 
 * Clone this repository
-* ```cd cyMugic```
+* Build using Maven:
+```bash
+cd cyEZVis
+mvn clean install
+```
 
-Building is simple.  You just need to build the App with Maven.
-For now, you need to specify the IP address of the target CalVR system __before__ building this App.  ___PacketSender.java___ is the code you need to set IP address and port number.  Defaults are:
+### Change IP Address and Port
+Default IP address and port are:
 
-* Port Number: 16667
-* IP address: 127.0.0.1
+* IP Address: ___127.0.0.1___
+* Port number: ___16667___
+
+To change these, you can use standard property dialog in Cytoscape: 
+
+1. Select ___Edit --> Preferences ---> Properties...___
+1. Click ___Add___ and set the following:
+  * ___calvr.ip___
+  * ___calvr.port___
+
+![](https://dl.dropboxusercontent.com/u/161833/calvr-props.png)
+
  
 ```
 mvn clean install
