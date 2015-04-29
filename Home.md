@@ -28,6 +28,10 @@ It is a bit tricky to install CalVR on Mac because of lots of dependency.  Here 
 cd cyEZVis
 mvn clean install
 ```
+* Copy the binary (JAR file) to Cytoscape App directory
+```bash
+cp target/mugic-0.1.1.jar ~/CytoscapeConfiguration/3/apps/installed
+```
 
 ### Change IP Address and Port
 Default IP address and port are:
@@ -44,17 +48,13 @@ To change these, you can use standard property dialog in Cytoscape:
 
 ![](https://dl.dropboxusercontent.com/u/161833/calvr-props.png)
 
- 
-```
-mvn clean install
-cp target/mugic-0.1.1.jar ~/CytoscapeConfiguration/3/apps/installed
-```
+## Using cyEZVis
 
-## Using cyMUGIC
-Simply run CalVR and Cytoscape.
-
+* Start Cytoscape and CalVR
+* (Optional) Set IP address and port number from Cytoscape preferences menu
 * Load any network
+  * Here is a sample session file (Use ___Open...___ in Cytoscape): https://drive.google.com/open?id=0B4gl87Wb8gAmRnZjbXEyTWh0cnM&authuser=0
 * Visualize it
-* ___App-->CalVR-->Send Current Network View
+* ___App-->CalVR-->Send Current Network View___
 * Double-right-click on CalVR window to show menu
 * ___View All__ to fit the network view.
